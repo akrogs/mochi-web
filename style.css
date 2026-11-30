@@ -303,6 +303,44 @@ h3 {
   font-weight: 600;
 }
 
+.kit a.caption {
+  text-decoration: none;
+}
+
+.kit a.caption:hover {
+  text-decoration: underline;
+}
+
+/* One colouring page: the sheet large, under its title and download button. */
+.drawing .crumbs {
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+
+.drawing img.big {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  margin: 8px auto 36px;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 4px 22px rgb(74 47 107 / 20%);
+}
+
+/* An article page (e.g. travel games): readable line length, aligned with the header. */
+.article > * {
+  max-width: 720px;
+}
+
+.article h2 {
+  margin-top: 36px;
+}
+
+.article li {
+  margin-bottom: 10px;
+}
+
 footer.wrap {
   margin-bottom: 32px;
   color: var(--ink-soft);
