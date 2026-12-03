@@ -4,12 +4,14 @@
     <loc>https://fuwiapp.com/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/"/>
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://fuwiapp.com/en/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/"/>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -123,5 +125,12 @@
   <url>
     <loc>https://fuwiapp.com/juegos-sin-internet/</loc>
     <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://fuwiapp.com/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/"/>
+    <lastmod>2026-12-03</lastmod>
   </url>
 </urlset>
