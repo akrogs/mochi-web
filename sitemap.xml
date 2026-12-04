@@ -18,12 +18,14 @@
     <loc>https://fuwiapp.com/colorear/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/colorear/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/coloring/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/colorir/"/>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://fuwiapp.com/en/coloring/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/colorear/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/coloring/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/colorir/"/>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -42,84 +44,98 @@
     <loc>https://fuwiapp.com/colorear/hola/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/colorear/hola/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/coloring/hello/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/colorir/ola/"/>
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://fuwiapp.com/en/coloring/hello/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/colorear/hola/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/coloring/hello/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/colorir/ola/"/>
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://fuwiapp.com/colorear/manzana/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/colorear/manzana/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/coloring/apple/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/colorir/maca/"/>
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://fuwiapp.com/en/coloring/apple/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/colorear/manzana/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/coloring/apple/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/colorir/maca/"/>
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://fuwiapp.com/colorear/bano/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/colorear/bano/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/coloring/bath/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/colorir/banho/"/>
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://fuwiapp.com/en/coloring/bath/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/colorear/bano/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/coloring/bath/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/colorir/banho/"/>
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://fuwiapp.com/colorear/buenas-noches/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/colorear/buenas-noches/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/coloring/good-night/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/colorir/boa-noite/"/>
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://fuwiapp.com/en/coloring/good-night/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/colorear/buenas-noches/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/coloring/good-night/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/colorir/boa-noite/"/>
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://fuwiapp.com/colorear/navidad/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/colorear/navidad/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/coloring/christmas/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/colorir/natal/"/>
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://fuwiapp.com/en/coloring/christmas/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/colorear/navidad/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/coloring/christmas/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/colorir/natal/"/>
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://fuwiapp.com/colorear/reyes/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/colorear/reyes/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/coloring/three-kings/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/colorir/reis/"/>
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://fuwiapp.com/en/coloring/three-kings/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/colorear/reyes/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/coloring/three-kings/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/colorir/reis/"/>
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://fuwiapp.com/colorear/sombrero/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/colorear/sombrero/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/coloring/hat/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/colorir/chapeu/"/>
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://fuwiapp.com/en/coloring/hat/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/colorear/sombrero/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/coloring/hat/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/colorir/chapeu/"/>
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
@@ -132,5 +148,61 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/"/>
     <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://fuwiapp.com/pt/colorir/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/colorear/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/coloring/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/colorir/"/>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://fuwiapp.com/pt/colorir/ola/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/colorear/hola/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/coloring/hello/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/colorir/ola/"/>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://fuwiapp.com/pt/colorir/maca/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/colorear/manzana/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/coloring/apple/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/colorir/maca/"/>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://fuwiapp.com/pt/colorir/banho/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/colorear/bano/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/coloring/bath/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/colorir/banho/"/>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://fuwiapp.com/pt/colorir/boa-noite/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/colorear/buenas-noches/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/coloring/good-night/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/colorir/boa-noite/"/>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://fuwiapp.com/pt/colorir/natal/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/colorear/navidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/coloring/christmas/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/colorir/natal/"/>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://fuwiapp.com/pt/colorir/reis/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/colorear/reyes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/coloring/three-kings/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/colorir/reis/"/>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://fuwiapp.com/pt/colorir/chapeu/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/colorear/sombrero/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/coloring/hat/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/colorir/chapeu/"/>
+    <lastmod>2026-12-04</lastmod>
   </url>
 </urlset>
