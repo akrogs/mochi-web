@@ -141,6 +141,7 @@
   <url>
     <loc>https://fuwiapp.com/juegos-sin-internet/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/juegos-sin-internet/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/offline-games/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/jogos-sem-internet/"/>
     <lastmod>2026-11-30</lastmod>
   </url>
@@ -210,6 +211,14 @@
   <url>
     <loc>https://fuwiapp.com/pt/jogos-sem-internet/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/juegos-sin-internet/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/offline-games/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/jogos-sem-internet/"/>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://fuwiapp.com/en/offline-games/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fuwiapp.com/juegos-sin-internet/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fuwiapp.com/en/offline-games/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fuwiapp.com/pt/jogos-sem-internet/"/>
     <lastmod>2026-12-04</lastmod>
   </url>
